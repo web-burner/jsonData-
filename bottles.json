@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "HydroFlow Bottle",
+    "brand": "HydroFlow",
+    "capacity": "500ml",
+    "material": "Stainless Steel",
+    "color": "Black",
+    "price": 19.99,
+    "inStock": true,
+    "image": "https://picsum.photos/id/26/300/300"
+  },
+  {
+    "id": 2,
+    "name": "AquaPure Flask",
+    "brand": "AquaPure",
+    "capacity": "750ml",
+    "material": "Plastic",
+    "color": "Blue",
+    "price": 12.50,
+    "inStock": true,
+    "image": "https://picsum.photos/id/30/300/300"
+  },
+  {
+    "id": 3,
+    "name": "EcoSip Bottle",
+    "brand": "EcoSip",
+    "capacity": "1L",
+    "material": "Glass",
+    "color": "Green",
+    "price": 24.99,
+    "inStock": false,
+    "image": "https://picsum.photos/id/42/300/300"
+  },
+  {
+    "id": 4,
+    "name": "TrailMate Bottle",
+    "brand": "TrailMate",
+    "capacity": "650ml",
+    "material": "Aluminum",
+    "color": "Silver",
+    "price": 16.75,
+    "inStock": true,
+    "image": "https://picsum.photos/id/96/300/300"
+  },
+  {
+    "id": 5,
+    "name": "ChillWave Tumbler",
+    "brand": "ChillWave",
+    "capacity": "900ml",
+    "material": "Stainless Steel",
+    "color": "White",
+    "price": 29.99,
+    "inStock": false,
+    "image": "https://picsum.photos/id/1080/300/300"
+  }
+]
